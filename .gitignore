@@ -1,0 +1,17 @@
+# 构建产物
+cmake-build-*/
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+
+# 编辑器
+.idea/
+.vscode/
+.cproject
+.project
+.mxproject
